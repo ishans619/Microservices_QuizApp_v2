@@ -53,7 +53,7 @@ public class questionController {
 
     @GetMapping("generate")
     public ResponseEntity<List<Integer>> getQuestionsForQuiz(@RequestParam String categoryName, @RequestParam Integer numQuestions){
-        return service.getQuestionsForQuiz(categoryName, numQuestions);
+        return service.getQuestionsForQuiz(categoryName + "Hi", numQuestions);
     }
 
     @PostMapping("getQuestions")
